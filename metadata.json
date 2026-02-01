@@ -1,0 +1,7 @@
+{
+  "name": "TrendQuest: Gemini Keyword Intelligence",
+  "description": "A powerful keyword research tool powered by Gemini 3.0 Flash and Google Search Grounding. Discover short and long-tail keywords, trending terms on Google and YouTube, and localization-based insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
